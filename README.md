@@ -25,7 +25,7 @@ Sistema de distribuidora (molde Distribuidora de VB, plan Pro) con:
 
 ## Usuarios
 
-Dueño · Administración · Preventista · Depósito · Reparto. **Hoy se entra con un toque** (como en las demos, porque todavía no hay nube).
+Dueño · Supervisor · Administración · Preventista · Depósito · Reparto. **Hoy se entra con un toque** (como en las demos, porque todavía no hay nube).
 Cuando se conecte la nube, cada uno pasa a entrar con **su usuario y clave**.
 
 ## Datos
