@@ -1,6 +1,6 @@
 # Membranas Salta · Sistema VB
 
-Sistema de gestión de **Membranas Salta** (distribuidor de membranas e impermeabilización, Salta), armado por **Vincular Business** desde la fuente única del Sistema VB (repositorio AlmacenRAVE).
+Sistema de gestión de **Membranas Salta** (impermeabilización y construcción, Salta Capital), armado por **Vincular Business** desde la fuente única del Sistema VB (repositorio AlmacenRAVE).
 
 **Dirección:** https://raveholding.github.io/membranassalta/
 
@@ -16,6 +16,12 @@ Sistema de distribuidora (molde Distribuidora de VB, plan Pro) con:
 - **Clientes con provincia y localidad**: alta con la provincia por defecto **Salta**, filtro por provincia/localidad, campañas de WhatsApp
   y exportación sólo con los filtrados, importación desde Excel/CSV.
 - Sin Centro Inteligente y sin notificaciones push. Estética de Almacén RAVE (barra lateral oscura) con acento propio.
+
+## Dos sucursales
+
+- **Urquiza 1111** (impermeabilización) y **Parque La Vega** (ferretería y construcción): cada una con su acceso y catálogo en la web, su caja y su stock.
+- El pedido de WhatsApp dice para qué sucursal es. Si es de las dos, separa los artículos.
+- El dueño completa todo en **Configuración → Negocio → «Cajas y sucursales: datos de cada sucursal»**: dirección, teléfono, WhatsApp, textos y qué categorías vende cada una.
 
 ## Usuarios
 
